@@ -17,7 +17,6 @@ lxx.A.ASMS	<null>	adjective, Acc Sing Masc Superlative
 lxx.A.ASN	<null>	adjective, Acc Sing Neut
 lxx.A.ASNC	<null>	adjective, Acc Sing Neut Compar
 lxx.A.ASNS	<null>	adjective, Acc Sing Neut Superlative
-lxx.A.B	<null>	adjective, 
 lxx.A.D	<null>	adjective, Dat
 lxx.A.DP	<null>	adjective, Dat Plur
 lxx.A.DPF	<null>	adjective, Dat Plur Fem
@@ -72,7 +71,6 @@ lxx.A.NSMS	<null>	adjective, Nom Sing Masc Superlative
 lxx.A.NSN	<null>	adjective, Nom Sing Neut
 lxx.A.NSNC	<null>	adjective, Nom Sing Neut Compar
 lxx.A.NSNS	<null>	adjective, Nom Sing Neut Superlative
-lxx.A.P	<null>	adjective, Pres
 lxx.A.VPM	<null>	adjective, Voc Plur Masc
 lxx.A.VPN	<null>	adjective, Voc Plur Neut
 lxx.A.VPNS	<null>	adjective, Voc Plur Neut Superlative
@@ -88,16 +86,15 @@ lxx.C+D	<null>	conjunction + adverb
 lxx.C+RD.DPM	<null>	conjunction + pronoun, demonstrative, Dat Plur Masc
 lxx.C+RD.GSM	<null>	conjunction + pronoun, demonstrative, Gen Sing Masc
 lxx.C+RD.NPM	<null>	conjunction + pronoun, demonstrative, Nom Plur Masc
-lxx.C+RP.AS	<null>	conjunction + pronoun, relative, Acc Sing
-lxx.C+RP.DS	<null>	conjunction + pronoun, relative, Dat Sing
-lxx.C+RP.GS	<null>	conjunction + pronoun, relative, Gen Sing
-lxx.C+RP.NS	<null>	conjunction + pronoun, relative, Nom Sing
-lxx.C+RP.NSM	<null>	conjunction + pronoun, relative, Nom Sing Masc
+lxx.C+RP.AS	<null>	conjunction + pronoun, personal/possessive, Acc Sing
+lxx.C+RP.DS	<null>	conjunction + pronoun, personal/possessive, Dat Sing
+lxx.C+RP.GS	<null>	conjunction + pronoun, personal/possessive, Gen Sing
+lxx.C+RP.NS	<null>	conjunction + pronoun, personal/possessive, Nom Sing
+lxx.C+RP.NSM	<null>	conjunction + pronoun, personal/possessive, Nom Sing Masc
 lxx.C+X	<null>	conjunction + particle
 lxx.D	<null>	adverb
 lxx.D.APN	<null>	adverb, Acc Plur Neut
 lxx.D.DSF	<null>	adverb, Dat Sing Fem
-lxx.D.P	<null>	adverb, Pres
 lxx.I	<null>	interjection
 lxx.M	<null>	indeclinable number
 lxx.M.ADF	<null>	indeclinable number, Acc Dual Fem
@@ -128,7 +125,6 @@ lxx.M3M.ASN	<null>	indeclinable number, Acc Sing Neut
 lxx.M3M.NPN	<null>	indeclinable number, Nom Plur Neut
 lxx.N	<null>	noun
 lxx.N.A	<null>	noun, Acc
-lxx.N.AAN	<null>	noun, Aor Act Infin
 lxx.N.AP	<null>	noun, Acc Plur
 lxx.N.APF	<null>	noun, Acc Plur Fem
 lxx.N.APM	<null>	noun, Acc Plur Masc
@@ -159,7 +155,6 @@ lxx.N.GSF	<null>	noun, Gen Sing Fem
 lxx.N.GSM	<null>	noun, Gen Sing Masc
 lxx.N.GSN	<null>	noun, Gen Sing Neut
 lxx.N.N	<null>	noun, Nom
-lxx.N.N M	<null>	noun, Nom Masc
 lxx.N.NP	<null>	noun, Nom Plur
 lxx.N.NPF	<null>	noun, Nom Plur Fem
 lxx.N.NPM	<null>	noun, Nom Plur Masc
@@ -346,7 +341,6 @@ lxx.V.AAO2P	<null>	verb, Aor Act Opt 2nd Plur
 lxx.V.AAO2S	<null>	verb, Aor Act Opt 2nd Sing
 lxx.V.AAO3P	<null>	verb, Aor Act Opt 3rd Plur
 lxx.V.AAO3S	<null>	verb, Aor Act Opt 3rd Sing
-lxx.V.AAP3S	<null>	verb, Aor Act Part 3rd Sing
 lxx.V.AAPAPF	<null>	verb, Aor Act Part Acc Plur Fem
 lxx.V.AAPAPM	<null>	verb, Aor Act Part Acc Plur Masc
 lxx.V.AAPAPN	<null>	verb, Aor Act Part Acc Plur Neut
@@ -371,14 +365,12 @@ lxx.V.AAPNSF	<null>	verb, Aor Act Part Nom Sing Fem
 lxx.V.AAPNSM	<null>	verb, Aor Act Part Nom Sing Masc
 lxx.V.AAPNSN	<null>	verb, Aor Act Part Nom Sing Neut
 lxx.V.AAPVSF	<null>	verb, Aor Act Part Voc Sing Fem
-lxx.V.AAS	<null>	verb, Aor Act Subj
 lxx.V.AAS1P	<null>	verb, Aor Act Subj 1st Plur
 lxx.V.AAS1S	<null>	verb, Aor Act Subj 1st Sing
 lxx.V.AAS2P	<null>	verb, Aor Act Subj 2nd Plur
 lxx.V.AAS2S	<null>	verb, Aor Act Subj 2nd Sing
 lxx.V.AAS3P	<null>	verb, Aor Act Subj 3rd Plur
 lxx.V.AAS3S	<null>	verb, Aor Act Subj 3rd Sing
-lxx.V.AI3P	<null>	verb, Fut Act Ind 3rd Plur
 lxx.V.AMD2P	<null>	verb, Aor Mid Imperative 2nd Plur
 lxx.V.AMD2S	<null>	verb, Aor Mid Imperative 2nd Sing
 lxx.V.AMD3P	<null>	verb, Aor Mid Imperative 3rd Plur
@@ -395,7 +387,6 @@ lxx.V.AMO1S	<null>	verb, Aor Mid Opt 1st Sing
 lxx.V.AMO2S	<null>	verb, Aor Mid Opt 2nd Sing
 lxx.V.AMO3P	<null>	verb, Aor Mid Opt 3rd Plur
 lxx.V.AMO3S	<null>	verb, Aor Mid Opt 3rd Sing
-lxx.V.AMP	<null>	verb, Aor Mid Part
 lxx.V.AMPAPF	<null>	verb, Aor Mid Part Acc Plur Fem
 lxx.V.AMPAPM	<null>	verb, Aor Mid Part Acc Plur Masc
 lxx.V.AMPAPN	<null>	verb, Aor Mid Part Acc Plur Neut
@@ -432,14 +423,13 @@ lxx.V.API2P	<null>	verb, Aor Pass Ind 2nd Plur
 lxx.V.API2S	<null>	verb, Aor Pass Ind 2nd Sing
 lxx.V.API3P	<null>	verb, Aor Pass Ind 3rd Plur
 lxx.V.API3S	<null>	verb, Aor Pass Ind 3rd Sing
-lxx.V.APN	<null>	verb, Acc Plur Neut
+lxx.V.APN	<null>	verb, Aor Pass Infin
 lxx.V.APO1P	<null>	verb, Aor Pass Opt 1st Plur
 lxx.V.APO1S	<null>	verb, Aor Pass Opt 1st Sing
 lxx.V.APO2P	<null>	verb, Aor Pass Opt 2nd Plur
 lxx.V.APO2S	<null>	verb, Aor Pass Opt 2nd Sing
 lxx.V.APO3P	<null>	verb, Aor Pass Opt 3rd Plur
 lxx.V.APO3S	<null>	verb, Aor Pass Opt 3rd Sing
-lxx.V.APP2S	<null>	verb, Aor Pass Part 2nd Sing
 lxx.V.APPAPF	<null>	verb, Aor Pass Part Acc Plur Fem
 lxx.V.APPAPM	<null>	verb, Aor Pass Part Acc Plur Masc
 lxx.V.APPAPN	<null>	verb, Aor Pass Part Acc Plur Neut
@@ -547,7 +537,6 @@ lxx.V.PAD2P	<null>	verb, Pres Act Imperative 2nd Plur
 lxx.V.PAD2S	<null>	verb, Pres Act Imperative 2nd Sing
 lxx.V.PAD3P	<null>	verb, Pres Act Imperative 3rd Plur
 lxx.V.PAD3S	<null>	verb, Pres Act Imperative 3rd Sing
-lxx.V.PAI	<null>	verb, Pres Act Ind
 lxx.V.PAI1P	<null>	verb, Pres Act Ind 1st Plur
 lxx.V.PAI1S	<null>	verb, Pres Act Ind 1st Sing
 lxx.V.PAI2P	<null>	verb, Pres Act Ind 2nd Plur
@@ -607,7 +596,6 @@ lxx.V.PMO1S	<null>	verb, Pres Mid Opt 1st Sing
 lxx.V.PMO2S	<null>	verb, Pres Mid Opt 2nd Sing
 lxx.V.PMO3P	<null>	verb, Pres Mid Opt 3rd Plur
 lxx.V.PMO3S	<null>	verb, Pres Mid Opt 3rd Sing
-lxx.V.PMP3P	<null>	verb, Pres Mid Part 3rd Plur
 lxx.V.PMPAPF	<null>	verb, Pres Mid Part Acc Plur Fem
 lxx.V.PMPAPM	<null>	verb, Pres Mid Part Acc Plur Masc
 lxx.V.PMPAPN	<null>	verb, Pres Mid Part Acc Plur Neut
@@ -626,7 +614,6 @@ lxx.V.PMPGPN	<null>	verb, Pres Mid Part Gen Plur Neut
 lxx.V.PMPGSF	<null>	verb, Pres Mid Part Gen Sing Fem
 lxx.V.PMPGSM	<null>	verb, Pres Mid Part Gen Sing Masc
 lxx.V.PMPGSN	<null>	verb, Pres Mid Part Gen Sing Neut
-lxx.V.PMPNDM	<null>	verb, Pres Mid Part Nom Dual Masc
 lxx.V.PMPNPF	<null>	verb, Pres Mid Part Nom Plur Fem
 lxx.V.PMPNPM	<null>	verb, Pres Mid Part Nom Plur Masc
 lxx.V.PMPNPN	<null>	verb, Pres Mid Part Nom Plur Neut
@@ -758,7 +745,6 @@ lxx.V.XPI2S	<null>	verb, Perf Pass Ind 2nd Sing
 lxx.V.XPI3P	<null>	verb, Perf Pass Ind 3rd Plur
 lxx.V.XPI3S	<null>	verb, Perf Pass Ind 3rd Sing
 lxx.V.XPN	<null>	verb, Perf Pass Infin
-lxx.V.XPP2S	<null>	verb, Perf Pass Ind 2nd Sing
 lxx.V.XPPAPF	<null>	verb, Perf Pass Part Acc Plur Fem
 lxx.V.XPPAPM	<null>	verb, Perf Pass Part Acc Plur Masc
 lxx.V.XPPAPN	<null>	verb, Perf Pass Part Acc Plur Neut
@@ -797,5 +783,4 @@ lxx.V.YMPNPM	<null>	verb, Pluperf Mid Part Nom Plur Masc
 lxx.V.YMPNSM	<null>	verb, Pluperf Mid Part Nom Sing Masc
 lxx.V.YMPNSN	<null>	verb, Pluperf Mid Part Nom Sing Neut
 lxx.V.YPI3S	<null>	verb, Pluperf Pass Ind 3rd Sing
-lxx.V.ZMI3S	<null>	verb, Fut Pass Ind 3rd Sing
 lxx.X	<null>	particle
