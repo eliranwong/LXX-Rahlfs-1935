@@ -1,3 +1,11 @@
+# The Latest Enhancements are extended in the Acoord Rahlfs Septuagint Projects
+
+Please find the latest work on LXX-Rahlfs-1935 at:
+
+https://github.com/accordbible/accord-rahlfs-septuagint
+
+https://github.com/accordbible/mapping-hebrew-bible-greek-septuagint
+
 # Looking for Android / iPhone / iPad versions?
 
 We have recently launched our mobile versions in Google Play Store and Apple App Store.
